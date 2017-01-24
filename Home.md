@@ -96,5 +96,3 @@ Without further ado, here's my list of things I'd like to one day include in thi
 * Override the default minecraft food (cooked meat, cake, bread, baked potato, etc) so that;
   1. The items can't be crafted without using tools/machines from this mod
   2. The durability (spoilage) effect includes the minecraft food items
-
-_Note:  This list is NOT complete, and I may throw in other items/blocks before these are included!_
