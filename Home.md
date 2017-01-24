@@ -85,7 +85,7 @@ Without further ado, here's my list of things I'd like to one day include in thi
 * Add custom food components that can be crafted
 * Add custom plants to be used in food crafting recipes
 
----- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities? ----
+**---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities? ----**
 
 * Initiate a process where-by a food item loses durability over time (spoils) so;
   1. The item will vanish when the durability reaches zero
@@ -97,5 +97,4 @@ Without further ado, here's my list of things I'd like to one day include in thi
   1. The items can't be crafted without using tools/machines from this mod
   2. The durability (spoilage) effect includes the minecraft food items
 
-
-**Note:  This list is NOT complete, and I may throw in other items/blocks before these are included!**
+_Note:  This list is NOT complete, and I may throw in other items/blocks before these are included!_
