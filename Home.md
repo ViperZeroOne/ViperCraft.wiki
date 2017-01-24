@@ -68,6 +68,7 @@ Below is a list of things I would like to include in this mod at some point.  At
    3. Animate the mixer head so it spins
    3. Accept RF input from the bottom (counter)
 
+* Add custom world generation which will include my ores and new plants
 * Create a counter (backsplash) that includes a small internal inventory
 * Create a counter (island) that includes a small internal inventory
 * Create a counter (overhead) that includes a small internal inventory
@@ -79,7 +80,6 @@ Below is a list of things I would like to include in this mod at some point.  At
 * Add custom machine items (from minecraft items) to be used in machine crafting
 * Add custom food components that can be crafted
 * Add custom plants to be used in food crafting recipes
-* Add custom world generation to include my ores and new food items
 
 ---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities ----
 
