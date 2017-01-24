@@ -7,16 +7,24 @@ My inspiration for a good portion of this mod came from my love of two other mod
 Without further ado, here's my list of things I'd like to one day include in this mod;
 
 
-* Create a "grinder" with the ability to;
+* Create a "Rock Crusher" with the ability to;
    1. Turn ores into 2x dusts (including those in the oreDictionary)
-   2. Accept RF input from all sides (with an internal power storage)
-   3. Allow the automated IMPORT of acceptable items into the grinder inventory
-   4. Allow the automated EXPORT of the ground up items
+   2. Turn other items into their alternates (stone -> gravel -> sand, etc)
+   3. Accept RF input from all sides (with an internal power storage)
+   4. Allow the automated IMPORT of acceptable items into the grinder inventory
+   5. Allow the automated EXPORT of the ground up items
 
-* Create a "furnace" with the ability to;
+* Create a "Smelter" with the ability to;
+   1. Turn ores/dusts into ingots (including those in the oreDictionary)
+   2. Have a more RP-friendly appearance (not a square block)
+   3. Burn coal or charcoal from a fuel slot (no wood)
+   4. Contain a small inventory 3 slot for the input items (can be different)
+   4. Contain a small inventory 3 slot for the output items (can be different)
+
+* Create an "Electric Smelter" with the ability to;
    1. Turn ores/dusts into ingots (including those in the oreDictionary)
    2. Accept RF input from all sides (with an internal power storage)
-   3. Allow the automated IMPORT of acceptable items into the furnace inventory
+   3. Allow the automated IMPORT of acceptable items into the smelter inventory
    4. Allow the automated EXPORT of the smelted items
 
 * Create a "stove" with the ability to;
