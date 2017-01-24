@@ -95,8 +95,8 @@ Without further ado, here's my list of things I'd like to one day include in thi
 * Include a light-colored (quartz & birch) variant of the counters/pantry
 * Include a dark-colored (coal block & dark oak) variant of the counters/pantry
 * Include a neutral-colored (andesite & jungle) variant of the counters/pantry
-* Include a white-colored and black-colored variant of all counter machinery
-* Include a white-colored and black-colored variant of the fridge/freezer/stove
+* Include a white-colored and a black-colored variant of all counter machinery
+* Include a white-colored and a black-colored variant of the fridge/freezer/stove
 
 **---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities? ----**
 
