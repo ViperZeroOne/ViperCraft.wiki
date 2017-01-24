@@ -1,0 +1,92 @@
+**## Hopes & Dreams:**
+
+Below is a list of things I would like to include in this mod at some point.  At present my modding capabilities aren't advanced enough to include most of these things, but I'm learning quickly and with any luck I'll be able to one day include them all.  Before I begin with my list of Hopes & Dreams, I'd like to note the following.  My inspiration for a good portion of this mod came from my love of Pam's Harvestcraft mod and MrCrayfish's Furniture mod.  While I do personally write my own code, it's safe to say that without those two fellow modders as inspiration it's quite possible I would have never started working on this mod.
+
+
+* Create a "grinder" with the ability to;
+   1. Turn ores into 2x dusts (including those in the oreDictionary)
+   2. Accept RF input from all sides (with an internal power storage)
+   3. Allow the automated IMPORT of acceptable items into the grinder inventory
+   4. Allow the automated EXPORT of the ground up items
+
+* Create a "furnace" with the ability to;
+   1. Turn ores/dusts into ingots (including those in the oreDictionary)
+   2. Accept RF input from all sides (with an internal power storage)
+   3. Allow the automated IMPORT of acceptable items into the furnace inventory
+   4. Allow the automated EXPORT of the smelted items
+
+* Create a "stove" with the ability to;
+   1. Cook both the default foods as well as my own foods
+   2. Will require a tool slot with appropriate tool for cooking
+   2. Accept RF input from all sides (with an internal power storage)
+
+* Create a "Prep Table" with the ability to;
+   1. Craft up my own custom food recipes
+   2. Will require a tool slot with an appropriate tool for the food
+
+* Create a "Sink (backsplash)" with the ability to;
+   1. Fill a empty bucket/bottle with water using a GUI
+   2. Allow piped input of water from the bottom and back
+   3. Contains a small fluid (water) inventory
+
+* Create a "Sink (island)" with the ability to;
+   1. Fill a empty bucket/bottle with water using a GUI
+   2. Allow piped input of water from the bottom
+   3. Contains a small fluid (water) inventory
+
+* Create a "Counter (backsplash)" with the ability to;
+   1. Accept RF input from the bottom and back sides
+   2. Export RF via the top surface
+   3. Contains a small RF storage
+
+* Create a "Counter (island)" with the ability to;
+   1. Accept RF input from the bottom and back sides
+   2. Export RF via the top surface
+   3. Contains a small RF storage
+
+* Create a "Microwave" with the ability to;
+   1. Accept RF input from the bottom (counter)
+   2. Cook specific mod items only, and maybe potatoes
+
+* Create a "Toaster Oven" with the ability to;
+   1. Accept RF input from the bottom (counter)
+   2. Cook specific mod items only
+
+* Create a "Blender" with the ability to;
+   1. Accept RF input from the bottom (counter)
+   2. Craft specific mod items only
+
+* Create a "Dairy Churn" with the ability to;
+   1. Craft specific food recipes over time (cheese, butter, etc)
+   2. Animate the plunger while the recipe processes
+   3. Process the recipe by manually right-clicking the plunger
+   4. Process up-to 3 identical items simultaneously into 3 outputs
+
+* Create a "Mixer" with the ability to;
+   1. Function as a powered Dairy Churn
+   2. Process only 1 item at a time, but faster
+   3. Animate the mixer head so it spins
+   3. Accept RF input from the bottom (counter)
+
+* Create a counter (backsplash) that includes a small internal inventory
+* Create a counter (island) that includes a small internal inventory
+* Create a counter (overhead) that includes a small internal inventory
+* Create a corner counter (backsplash) block for visual RP purposes
+* Create a corner counter (overhead) block for visual RP purposes
+* Create a fridge that includes a good-sized inventory (accepts RF?)
+* Create a freezer that includes a good-sized inventory (accepts RF?)
+* Create a pantry that includes a good-sized inventory
+* Add custom food components that can be crafted
+* Add custom plants to be used in food crafting recipes
+* Add custom world generation to include my ores and new food items
+
+---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities ----
+
+* Initiate a process where-by a food item loses durability over time (spoils)
+  1. The item will vanish when the durability reaches zero
+  2. Durability of the food will average out when stacked
+  3. Storing the food item in a fridge (low RF use) will slow durability loss
+  4. Storing the food item in a freezer (moderate RF use) will stop the durability loss
+
+
+**Note:  This list is NOT complete, and I may throw in other items/blocks before these are included!**
