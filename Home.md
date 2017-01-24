@@ -21,12 +21,12 @@ Without further ado, here's my list of things I'd like to one day include in thi
 
 * Create a "stove" with the ability to;
    1. Cook both the default foods as well as my own foods
-   2. Will require a tool slot with appropriate tool for cooking
+   2. Will have a tool slot requiring an appropriate tool to cook the food
    2. Accept RF input from all sides (with an internal power storage)
 
 * Create a "Prep Table" with the ability to;
    1. Craft up my own custom food recipes
-   2. Will require a tool slot with an appropriate tool for the food
+   2. Will have a tool slot requiring an appropriate tool to craft the food
 
 * Create a "Sink (backsplash)" with the ability to;
    1. Fill a empty bucket/bottle with water using a GUI
@@ -85,13 +85,17 @@ Without further ado, here's my list of things I'd like to one day include in thi
 * Add custom food components that can be crafted
 * Add custom plants to be used in food crafting recipes
 
----- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities ----
+---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities? ----
 
-* Initiate a process where-by a food item loses durability over time (spoils)
+* Initiate a process where-by a food item loses durability over time (spoils) so;
   1. The item will vanish when the durability reaches zero
   2. Durability of the food will average out when stacked
   3. Storing the food item in a fridge (low RF use) will slow durability loss
   4. Storing the food item in a freezer (moderate RF use) will stop the durability loss
+
+* Override the default minecraft food (cooked meat, cake, bread, baked potato, etc) so that;
+  1. The items can't be crafted without using tools/machines from this mod
+  2. The durability (spoilage) effect includes the minecraft food items
 
 
 **Note:  This list is NOT complete, and I may throw in other items/blocks before these are included!**
