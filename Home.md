@@ -98,7 +98,7 @@ Without further ado, here's my list of things I'd like to one day include in thi
 * Include a white-colored and a black-colored variant of all counter machinery
 * Include a white-colored and a black-colored variant of the fridge/freezer/stove
 
-**---- Hopes & Dreams That Might Be Beyond Minecraft's Capabilities? ----**
+**---- Hopes & Dreams That Might Always Be Beyond My Capabilities ----**
 
 * Initiate a process where-by a food item loses durability over time (spoils) so;
   1. The item will vanish when the durability reaches zero
