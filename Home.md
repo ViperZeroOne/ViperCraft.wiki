@@ -1,6 +1,6 @@
 ## Hopes & Dreams:
 
-Below is a list of things I would like to include in this mod at some point.  At present my modding capabilities aren't advanced enough to include most of these things, but I'm learning quickly and with any luck I'll be able to one day include them all.  Before I begin with my list of Hopes & Dreams, I'd like to note the following
+Below is a list of things I would like to include in this mod at some point.  At present my modding capabilities aren't advanced enough to include most of these things, but I'm learning quickly and with any luck I'll be able to start crossing them off one by one.  Before I begin with my list of Hopes & Dreams, I'd like to note the following
 
 My inspiration for a good portion of this mod came from my love of two other mods done by two wonderful people.  The first being Pam's Harvestcraft and the second being MrCrayfish's Furniture mod.  While I do personally write my own code, it's safe to say that without these two fellow modders as inspiration it's quite possible I would have never started working on this mod in the first place.  So a huge thank you to both Pam and MrCrayfish.
 
