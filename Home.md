@@ -76,6 +76,7 @@ Below is a list of things I would like to include in this mod at some point.  At
 * Create a fridge that includes a good-sized inventory (accepts RF?)
 * Create a freezer that includes a good-sized inventory (accepts RF?)
 * Create a pantry that includes a good-sized inventory
+* Add custom machine items (from minecraft items) to be used in machine crafting
 * Add custom food components that can be crafted
 * Add custom plants to be used in food crafting recipes
 * Add custom world generation to include my ores and new food items
